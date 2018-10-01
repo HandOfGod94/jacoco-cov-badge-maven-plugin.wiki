@@ -1,6 +1,6 @@
 ### Contents
 - [Plugin Documentation](#plugin-documentation)
-    - [badge:badge](#badgebadge)
+    - [badge](#badge)
         - [Full Name](#full-name)
         - [Description](#description)
         - [Attributes](#attributes)
@@ -10,11 +10,11 @@
 ## Plugin Documentation
 Goals avilable for this plugin.
 
-| Goal            | Description                                                                                                                                                               |
-| --------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Goal                  | Description                                                                                                                                                               |
+| --------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | [badge](#badge) | Generates a badge file (svg/jpg/png) inside project build directory. Generally its the `target` directory. Output can be changed by using various config options with it. |
 
-### badge:badge
+### badge
 
 #### Full Name
 `org.gahan:jacoco-cov-badge-maven-plugin:1.0-SNAPSHOT:badge`
