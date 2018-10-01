@@ -1,14 +1,42 @@
 ### Contents
 - [Plugin Documentation](#plugin-documentation)
+    - [badge:badge](#badgebadge)
+        - [Full Name](#full-name)
+        - [Description](#description)
+        - [Attributes](#attributes)
+        - [Parameters](#parameters)
 - [System Requirements](#system-requirements)
-- [Usage](#usage)
   
 ## Plugin Documentation
 Goals avilable for this plugin.
 
-| Goal  | Description |
-| ----- | ------------ |
-| badge | Generates a badge file (svg/jpg/png) inside project build directory. Generally its the `target` direcoty. Checkout various parameters that can be used with it. |
+| Goal            | Description                                                                                                                                                               |
+| --------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| [badge](#badge) | Generates a badge file (svg/jpg/png) inside project build directory. Generally its the `target` directory. Output can be changed by using various config options with it. |
+
+### badge:badge
+
+#### Full Name
+`org.gahan:jacoco-cov-badge-maven-plugin:1.0-SNAPSHOT:badge`
+
+#### Description
+Generates a badge file (svg/jpg/png) inside project build directory. Generally its the `target` directory. Output can be 
+changed by using various config options with it.
+
+#### Attributes
+* Requires a Maven project to be executed.
+* Requires `jacoco` csv report to be generated.
+* (TODO) The goal is thread-safe and supports parallel builds.
+* Binds by default to the lifecycle phase: `verify`.
+
+#### Parameters
+All the following parameters are optional as all of them have a default, value if not provided.
+| Name                 | Type     | Description                                                                                                                                                                                                               |
+| -------------------- | -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| badgeLabel           | `String` | Label for the badge.<br>**Default value is:** `coverage`.<br>**User Property is:** `badge.badgeLabel`                                                                                                                     |
+| jacocoReportLocation | `File`   | File location for the jacoco csv report.<br>****Default value is:** `${project.reporting.outputDirectory}/jacoco/jacoco.csv`.<br>**User Property is:** `badge.jacocoReportLocation`                                       |
+| outputFile           | `File`   | File location where you want to keep generated svg file.<br>****Default value is:** `${project.build.directory}/coverage.svg`.<br>**User Property is:** `badge.outputFile`                                                |
+| coverageCategory     | `enum`   | The category which will be considered to generate badge.<br>This includes: `INSTRUCTION`,`BRANCH`,`LINE`,`COMPLEXITY`,`METHOD`.<br>**Default value is:** `INSTRUCTION`.<br>**User Property is:** `badge.coverageCategory` |
 
 ## System Requirements
 The following specifies the minimum requirements to run this Maven plugin:
@@ -20,33 +48,3 @@ The following specifies the minimum requirements to run this Maven plugin:
 | Memory     | No minimum requirement                            |
 | Disk Space | No minimum requirement                            |
 
-## Usage
-You should specify the version in your project's plugin configuration:
-```xml
-<project>
-  ...
-  <build>
-    <!-- To define the plugin version in your parent POM -->
-    <pluginManagement>
-      <plugins>
-        <plugin>
-          <groupId>org.gahan</groupId>
-          <artifactId>jacoco-badge-maven-plugin</artifactId>
-          <version>1.0-SNAPSHOT</version>
-        </plugin>
-        ...
-      </plugins>
-    </pluginManagement>
-    <!-- To use the plugin goals in your POM or parent POM -->
-    <plugins>
-      <plugin>
-        <groupId>org.gahan</groupId>
-          <artifactId>jacoco-badge-maven-plugin</artifactId>
-          <version>1.0-SNAPSHOT</version>
-      </plugin>
-      ...
-    </plugins>
-  </build>
-  ...
-</project>
-```
