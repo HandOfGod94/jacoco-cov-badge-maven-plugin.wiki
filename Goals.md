@@ -31,6 +31,7 @@ changed by using various config options with it.
 
 #### Parameters
 All the following parameters are optional as all of them have a default, value if not provided.
+
 | Name                 | Type     | Description                                                                                                                                                                                                               |
 | -------------------- | -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | badgeLabel           | `String` | Label for the badge.<br>**Default value is:** `coverage`.<br>**User Property is:** `badge.badgeLabel`                                                                                                                     |
