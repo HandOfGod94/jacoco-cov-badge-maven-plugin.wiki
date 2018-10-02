@@ -10,8 +10,8 @@
 ## Plugin Documentation
 Goals avilable for this plugin.
 
-| Goal                  | Description                                                                                                                                                               |
-| --------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Goal            | Description                                                                                                                                                               |
+| --------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | [badge](#badge) | Generates a badge file (svg/jpg/png) inside project build directory. Generally its the `target` directory. Output can be changed by using various config options with it. |
 
 ### badge
@@ -32,12 +32,12 @@ changed by using various config options with it.
 #### Parameters
 All the following parameters are optional as all of them have a default, value if not provided.
 
-| Name                 | Type     | Description                                                                                                                                                                                                               |
-| -------------------- | -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| badgeLabel           | `String` | Label for the badge.<br>**Default value is:** `coverage`.<br>**User Property is:** `badge.badgeLabel`                                                                                                                     |
-| jacocoReportLocation | `File`   | File location for the jacoco csv report.<br>****Default value is:** `${project.reporting.outputDirectory}/jacoco/jacoco.csv`.<br>**User Property is:** `badge.jacocoReportLocation`                                       |
-| outputFile           | `File`   | File location where you want to keep generated svg file.<br>****Default value is:** `${project.build.directory}/coverage.svg`.<br>**User Property is:** `badge.outputFile`                                                |
-| coverageCategory     | `enum`   | The category which will be considered to generate badge.<br>This includes: `INSTRUCTION`,`BRANCH`,`LINE`,`COMPLEXITY`,`METHOD`.<br>**Default value is:** `INSTRUCTION`.<br>**User Property is:** `badge.coverageCategory` |
+| Name                 | Type     | Description                                                                                                                                                                                                                                                                                                                                                                                                                               |
+| -------------------- | -------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| badgeLabel           | `String` | Label for the badge.<br>**Default value is:** `coverage`.<br>**User Property is:** `badge.badgeLabel`                                                                                                                                                                                                                                                                                                                                     |
+| jacocoReportLocation | `File`   | File location for the jacoco csv report.<br>**Default value is:** `${project.reporting.outputDirectory}/jacoco/jacoco.csv`.<br>**User Property is:** `badge.jacocoReportLocation`                                                                                                                                                                                                                                                         |
+| outputFile           | `File`   | File location where you want to keep generated badge file. The output format will be automatically detected based on the extension of the file.<br>*For e.g.* if you want to generate `jpg` file the *filename* will be `coverage.jpg`. <br>**If an unknown file format is given as input then it'll fall back to `svg`**<br>**Default value is:** `${project.build.directory}/coverage.svg`.<br>**User Property is:** `badge.outputFile` |
+| coverageCategory     | `enum`   | The category which will be considered to generate badge.<br>This includes: `INSTRUCTION`,`BRANCH`,`LINE`,`COMPLEXITY`,`METHOD`.<br>**Default value is:** `INSTRUCTION`.<br>**User Property is:** `badge.coverageCategory`                                                                                                                                                                                                                 |
 
 ## System Requirements
 The following specifies the minimum requirements to run this Maven plugin:
