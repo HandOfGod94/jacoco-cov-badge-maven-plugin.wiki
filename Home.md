@@ -29,7 +29,7 @@ Checkout [[Goals|Goals]] for more infomration.
 ## Usage
 General instruction on how to use Jacoco Coverage Badge plugin can be found in
 [[usage page|Usage]].  
-Checkout the [[color mappings|ColorMap]] to know more on how these colors are mapped
+Checkout the [[color mappings|Color-Map]] to know more on how these colors are mapped
 to coverage percentages.
 
 In case you have any queries regarding it, you can drop me a mail on gahan94rakh@gmail.com.
