@@ -3,6 +3,7 @@ percentage calculated from the report. It is desinged this way
 to have every badge generated from this utility to follow similar standards.
 
 The map based on the coverage percentage to color is as follows:
+
 | Coverage %age | ColorEnum   | Color     |
 | ------------- | ----------- | --------- |
 | 0-40          | RED         | `#e05d44` |
@@ -22,5 +23,7 @@ are optimal, then feel free to raise issue and we can have look on it.
 
 Some examples generated from the plugin, with different coverage ranges:
 
-![veryhigh](resources/veryhigh.svg) ![high](resources/high.svg)
-![medium](resources/medium.svg) ![low](resources/low.svg)
+[[https://github.com/HandOfGod94/jacoco-cov-badge-maven-plugin/blob/master/docs/resources/veryhigh.svg|veryhigh]]
+[[https://github.com/HandOfGod94/jacoco-cov-badge-maven-plugin/blob/master/docs/resources/high.svg|high]]
+[[https://github.com/HandOfGod94/jacoco-cov-badge-maven-plugin/blob/master/docs/resources/medium.svg|medium]]
+[[https://github.com/HandOfGod94/jacoco-cov-badge-maven-plugin/blob/master/docs/resources/low.svg|low]]
