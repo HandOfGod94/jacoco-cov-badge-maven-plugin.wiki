@@ -3,6 +3,7 @@ percentage calculated from the report. It is desinged this way
 to have every badge generated from this utility to follow similar standards.
 
 The map based on the coverage percentage to color is as follows:
+
 | Coverage %age | ColorEnum   | Color     |
 | ------------- | ----------- | --------- |
 | 0-40          | RED         | `#e05d44` |
