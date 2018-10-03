@@ -17,7 +17,7 @@ Goals avilable for this plugin.
 ### badge
 
 #### Full Name
-`org.gahan:jacoco-cov-badge-maven-plugin:1.0-SNAPSHOT:badge`
+`io.github.handofgod94:jacoco-cov-badge-maven-plugin:1.0-SNAPSHOT:badge`
 
 #### Description
 Generates a badge file (svg/jpg/png) inside project build directory. Generally its the `target` directory. Output can be 
@@ -33,7 +33,7 @@ changed by using various config options with it.
 All the following parameters are optional as all of them have a default, value if not provided.
 
 | Name                 | Type     | Description                                                                                                                                                                                                                                                                                                                                                                                                                               |
-| -------------------- | -------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| -------------------- | -------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | badgeLabel           | `String` | Label for the badge.<br>**Default value is:** `coverage`.<br>**User Property is:** `badge.badgeLabel`                                                                                                                                                                                                                                                                                                                                     |
 | jacocoReportLocation | `File`   | File location for the jacoco csv report.<br>**Default value is:** `${project.reporting.outputDirectory}/jacoco/jacoco.csv`.<br>**User Property is:** `badge.jacocoReportLocation`                                                                                                                                                                                                                                                         |
 | outputFile           | `File`   | File location where you want to keep generated badge file. The output format will be automatically detected based on the extension of the file.<br>*For e.g.* if you want to generate `jpg` file the *filename* will be `coverage.jpg`. <br>**If an unknown file format is given as input then it'll fall back to `svg`**<br>**Default value is:** `${project.build.directory}/coverage.svg`.<br>**User Property is:** `badge.outputFile` |
@@ -42,10 +42,10 @@ All the following parameters are optional as all of them have a default, value i
 ## System Requirements
 The following specifies the minimum requirements to run this Maven plugin:
 
-| Tool       | Version/Description                               |
-| ---------- | ------------------------------------------------- |
-| Maven      | 3.0 (To be confirmed, 3.5 and above are working). |
-| JDK        | 1.7                                               |
-| Memory     | No minimum requirement                            |
-| Disk Space | No minimum requirement                            |
+| Tool       | Version/Description                                            |
+| ---------- | -------------------------------------------------------------- |
+| Maven      | 3.5 (3.0 and above also should work, but I have not tested it) |
+| JDK        | 1.8                                                            |
+| Memory     | No minimum requirement                                         |
+| Disk Space | No minimum requirement                                         |
 

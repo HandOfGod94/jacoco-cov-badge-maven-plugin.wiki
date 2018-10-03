@@ -7,7 +7,7 @@ A typical `pom.xml` for the plugin will look like this.
   <build>
     <plugins>
       <plugin>
-        <groupId>org.gahan</groupId>
+        <groupId>io.github.handofgod94</groupId>
         <artifactId>jacoco-badge-maven-plugin</artifactId>
         <version>1.0-SNAPSHOT</version>
         <executions>
