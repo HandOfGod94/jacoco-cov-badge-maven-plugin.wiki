@@ -1,5 +1,4 @@
 The basic usage will use all the default values as describled in the [[Goals|Goals]].
-A typical `pom.xml` for the plugin will look like this.
 
 ### Basic Example
 ```xml
@@ -55,10 +54,11 @@ To generage `png` or `jpg` badges all you have to do is specify correct extensio
 
 > If unknown format is specified then by default `svg` badge will be generated.
 
-### Generate badges `method` coverage
+### Generate badges different coverage categories
 
 You can specify `coverageCategory` enum to calculate and generate badges for different category from `jacoco`
-report.
+report.  
+See [[goals|Goals]] for more info on different category options available.
 
 ```xml
 <project>
