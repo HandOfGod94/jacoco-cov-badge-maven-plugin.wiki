@@ -44,7 +44,7 @@ The following specifies the minimum requirements to run this Maven plugin:
 
 | Tool       | Version/Description                                            |
 | ---------- | -------------------------------------------------------------- |
-| Maven      | 3.5 (3.0 and above also should work, but I have not tested it) |
+| Maven      | Use `mvnw` wrapper supplied with project.                      |
 | JDK        | 1.8                                                            |
 | Memory     | No minimum requirement                                         |
 | Disk Space | No minimum requirement                                         |
