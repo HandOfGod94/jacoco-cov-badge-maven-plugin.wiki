@@ -9,7 +9,7 @@ The basic usage will use all the default values as describled in the [[Goals|Goa
       <plugin>
         <groupId>io.github.handofgod94</groupId>
         <artifactId>jacoco-cov-badge-maven-plugin</artifactId>
-        <version>1.0.0</version>
+        <version>1.1.0</version>
       </plugin>
     </plugins>
   </build>
@@ -32,7 +32,7 @@ To generage `png` or `jpg` badges all you have to do is specify correct extensio
       <plugin>
         <groupId>io.github.handofgod94</groupId>
         <artifactId>jacoco-cov-badge-maven-plugin</artifactId>
-        <version>1.0.0</version>
+        <version>1.1.0</version>
          <executions>
             <execution>
             <id>generate-badge</id>
@@ -68,7 +68,7 @@ See [[goals|Goals]] for more info on different category options available.
       <plugin>
         <groupId>io.github.handofgod94</groupId>
         <artifactId>jacoco-cov-badge-maven-plugin</artifactId>
-        <version>1.0.0</version>
+        <version>1.1.0</version>
          <executions>
             <execution>
             <id>generate-badge</id>
