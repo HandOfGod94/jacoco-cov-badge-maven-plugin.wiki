@@ -17,7 +17,7 @@ Goals avilable for this plugin.
 ### badge
 
 #### Full Name
-`io.github.handofgod94:jacoco-cov-badge-maven-plugin:1.0.0:badge`
+`io.github.handofgod94:jacoco-cov-badge-maven-plugin:1.1.0:badge`
 
 #### Description
 Generates a badge file (svg/jpg/png) inside project build directory. Generally its the `target` directory. Output can be 
